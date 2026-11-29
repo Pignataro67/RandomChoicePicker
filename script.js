@@ -24,7 +24,12 @@ function runAnimation() {
       if (e.animationName === 'goIn' && idx !== nextToLast) {
         num.classList.remove('in')
         num.classList.add('out')
-      
+      } else if (e.animationName === 'goOut' && num.nextElementSibling) {
+        num.nextElementSibling.classList.add('in')
+      } else {
+        counter.classList.add('hide')
+        finalMessage.classList.add('show')
+      }
     })
   })
 }
