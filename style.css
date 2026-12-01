@@ -16,3 +16,8 @@ h4 {
   margin: 5px;
   text-transform: uppercase;
 }
+
+counter {
+  position: fixed;
+  top: 50%;
+} 
