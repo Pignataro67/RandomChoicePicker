@@ -142,4 +142,9 @@ counter {
   display: inline-block;
   position: relative;
   transition: 0.3s;
-} 
+}
+
+#replay span:after{
+  content: '\00bb';
+  position: absolute;
+}
