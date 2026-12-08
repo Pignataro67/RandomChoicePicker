@@ -136,3 +136,8 @@ counter {
   cursor: pointer;
   transition: all 0.3s;
 }
+
+#replay span{
+  cursor: pointer;
+  display: inline-block;
+} 
