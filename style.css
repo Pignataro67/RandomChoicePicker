@@ -55,4 +55,8 @@ nav ul {
   position: relative;
   height: 30px;
   width: 30px;
+}
+
+.icon:focus {
+  outline: 0;
 } 
