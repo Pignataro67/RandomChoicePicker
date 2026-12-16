@@ -73,4 +73,7 @@ nav ul {
   background-color: #fff;
   border: 0;
   cursor: pointer;
+  padding: 0;
+  position: relative;
+  height: 30px;
 } 
