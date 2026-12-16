@@ -68,3 +68,9 @@ nav ul {
   position: absolute;
   top: 10px;
 }
+
+.icon {
+  background-color: #fff;
+  border: 0;
+  cursor: pointer;
+} 
