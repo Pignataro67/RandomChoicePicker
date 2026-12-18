@@ -96,4 +96,8 @@ nav ul {
 icon .line2 {
   top: auto;
   bottom: 10px;
+}
+
+nav.active .icon .line1 {
+  transform: rotate(-765deg) translateY(5.5px);
 } 
