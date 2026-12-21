@@ -1,4 +1,4 @@
-const toggle = document.getElementById('toggle')
-const nav = document.getElementById('nav')
-
-toggle.addEventListener('click', () => nav.classList.toggle('active'))
+const textEl = document.getElementById('text')
+const speedEl = document.getElementById('speed')
+const text = 'We Love Programming!'
+let idx = 1
