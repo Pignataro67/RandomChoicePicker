@@ -26,4 +26,6 @@ div {
 input {
   width: 50px;
   padding: 5px;
+  font-size: 18px;
+  background-color: darksalmon;
 }
