@@ -20,4 +20,6 @@ body {
 
 body::before {
   content: '';
+  position: absolute;
+  top: 0;
 }
