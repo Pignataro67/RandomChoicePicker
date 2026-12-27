@@ -34,4 +34,9 @@ body::before {
   width: 70vw;
   position: relative;
   overflow: hidden;
-} 
+}
+
+.slide {
+  opacity: 0;
+  height: 100vh;
+}
