@@ -63,3 +63,7 @@ body::before {
   top: 50%;
   transform: translateY(-50%);
 } 
+
+.arrow:focus {
+  outline: 0;
+} 
