@@ -6,7 +6,11 @@ const rightBtn = document.getElementById('right')
 let activeSlide = 0
 
 rightBtn.addEventListener('click', () => {
-  activeSlide++ 
+  activeSlide++
+
+  if (activeSlide > slides.length - 1) {
+    activeSlide = 0
+  }
 
   setBgToBody()
   setActiveSlide()
